@@ -3,7 +3,7 @@ use clap::Parser;
 mod printer;
 
 #[derive(Parser, Debug)]
-#[command(version, about)]
+#[command(version, about, name = "Hexcat")]
 struct Args {
     /// Number of bytes to print for each line
     #[arg(short, long, default_value_t = 27)]
