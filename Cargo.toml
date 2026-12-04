@@ -8,4 +8,4 @@ license = "MIT"
 publish = false
 
 [dependencies]
-clap = { version = "4.5.38", features = ["derive"] }
+clap = { version = "4.6.10", features = ["derive"] }
